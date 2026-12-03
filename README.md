@@ -10,6 +10,6 @@ The idea is to use that weekly perspective to make time for meaningful relations
 
 ## How to Run
 
-1. Open [Days_to_ConnectFinal.ipynb](https://colab.research.google.com/github/mbm223-cyber/days-to-connect/blob/main/Days_to_ConnectFinal.ipynb) in Google Colab.
+1. Open [Days_to_ConnectFinal.ipynb](https://colab.research.google.com/github/mbm223-cyber/days-to-connect/blob/eff9d766a668ebb8ce2c1e651550a6e4b5f26cc5/Days_to_ConnectFinal.ipynb) in Google Colab.
 2. Run the notebook cells from top to bottom.
 3. Enter your age and country when prompted to generate your report.
