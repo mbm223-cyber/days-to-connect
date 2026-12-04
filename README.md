@@ -4,7 +4,7 @@
 
 ## How It Works
 
-Days to Connect is a Python app that asks for your age and country. It looks up the average life expectancy for your country and shows how many weeks you have until age 72, the app’s reference age. The country figure is a population average.
+Days to Connect is a Python app that asks for your age and country. It shows your country’s average life expectancy and calculates the approximate weeks between your current age and that benchmark. It also offers a separate calculation showing your approximate weeks until age 72. These calculations provide perspective on time and encourage meaningful connection; they are not predictions of your lifespan.
 
 The idea is to use that weekly perspective to make time for meaningful relationships at any stage of life. That could mean reaching out to someone new, reconnecting with an old friend, or making more time for someone you already know.
 
